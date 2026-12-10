@@ -1,47 +1,66 @@
 name: .NET Regression Tests
 
-on:  # Запускается при push и pull request файлов .cs в ветку master
+on:
   push:
-    branches: [ "master" ]
+    branches: [ "main", "master" ]
     paths:
       - '**.cs'
+      - '**.yml'
   pull_request:
-    branches: [ "master" ]
+    branches: [ "main", "master" ]
     paths:
       - '**.cs'
 
-  jobs:
-    build-and-test:
-      runs-on: ubuntu-latest # ОС виртуальной машины
+permissions:
+  contents: read
+  checks: write
 
-      steps:
-        - name: Checkout repository
-          uses: actions/checkout@v4 # Клонирование репозитория на ВМ
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
 
-        - name: Setup .NET
-          uses: actions/setup-dotnet@v4
-          with:
-            dotnet-version: '10.0.x' # Установка .NET 10 на ВМ
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-        - name: Restore dependencies
-          run: dotnet restore   # Восстановление зависимостей
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
 
-        - name: Build solution  # Построение решения
-          run: dotnet build --no-restore --configuration Release
+      - name: Restore dependencies
+        run: dotnet restore
 
-        - name: Run tests   # Запуск тестов
-          run: dotnet test --no-build --configuration Release --verbosity normal
+      - name: Build solution
+        run: dotnet build --no-restore --configuration Release
 
-        - name: Run tests and generate TRX log  # Запуск тестов
-          run: dotnet test --no-build --configuration Release --logger "trx;LogFileName=test_results.trx"
-
-        - name: Test Report  # Сохранение отчета
-          uses: dorny/test-reporter@v2
-        if: success() || failure() # запускает этот шаг в любом случае
-          with:
-            name: Test results  
-            path: "**/*.trx"    # Путь сохранения результатов теста
-            reporter: dotnet-trx   # Формат результата
+      - name: Run tests, generate TRX log and Code Coverage
+        run: dotnet test PasswordUtils.Tests/PasswordUtils.Tests.csproj --no-build --configuration Release --logger "trx;LogFileName=test_results.trx" --collect:"XPlat Code Coverage" --results-directory ./TestResults
 
 
+      - name: Test Report
+        uses: dorny/test-reporter@v2
+        if: success() || failure()
+        with:
+          name: Test results
+          path: "**/test_results.trx"
+          reporter: dotnet-trx
 
+      - name: ReportGenerator
+        uses: danielpalme/ReportGenerator-GitHub-Action@5.4.4
+        if: success() || failure()
+        with:
+          reports: 'TestResults/**/coverage.cobertura.xml'
+          targetdir: 'coveragereport'
+          reporttypes: 'HtmlInline_AzurePipelines;MarkdownSummaryGithub'
+
+      - name: Upload Coverage Report
+        uses: actions/upload-artifact@v4
+        if: success() || failure()
+        with:
+          name: coverage-report
+          path: coveragereport
+
+      - name: Add Coverage Summary to Job
+        if: success() || failure()
+        run: cat coveragereport/SummaryGithub.md >> $GITHUB_STEP_SUMMARY

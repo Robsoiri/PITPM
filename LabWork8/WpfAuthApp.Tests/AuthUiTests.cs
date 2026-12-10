@@ -1,9 +1,12 @@
 ﻿using FlaUI.Core;
 using FlaUI.Core.AutomationElements;
+using FlaUI.Core.Capturing;
 using FlaUI.Core.Tools;
 using FlaUI.UIA3;
 using FluentAssertions;
-using System.Text.RegularExpressions;
+using System;
+using System.IO;
+using Xunit;
 
 namespace WpfAuthApp.Tests
 {
@@ -12,9 +15,10 @@ namespace WpfAuthApp.Tests
         private Application _app;
         private UIA3Automation _automation;
 
-        private const string AppPath = @"C:\Users\221\Students\ISPP-55\LabWork8\WpfAuthApp.Tests\AuthUiTests.cs";
+        private static readonly string AppPath = Path.GetFullPath(
+            Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\..\..\LabWork8\bin\Debug\net10.0-windows\LabWork8.exe"));
 
-        public AuthUiTests() 
+        public AuthUiTests()
         {
             _app = Application.Launch(AppPath);
             _automation = new UIA3Automation();
@@ -26,6 +30,7 @@ namespace WpfAuthApp.Tests
             {
                 _app.Close();
             }
+            _automation?.Dispose();
         }
 
         private void TakeScreenshot(string testName)
@@ -35,20 +40,20 @@ namespace WpfAuthApp.Tests
 
             using (var screenshot = Capture.Screen())
             {
-                var filePath = Path.Combine(screenshotDir, $"{testName}_{DateTime.Now:yyyyMMdd_HHmmss}.ping");
+                var filePath = Path.Combine(screenshotDir, $"{testName}_{DateTime.Now:yyyyMMdd_HHmmss}.png");
                 screenshot.ToFile(filePath);
             }
         }
 
         [Fact]
-        public void Test1_SuccessfulLogin_admin()
+        public void Test1_SuccessfulLogin_Admin()
         {
             try
             {
                 var window = _app.GetMainWindow(_automation);
 
                 var loginTextBox = window.FindFirstDescendant(cf => cf.ByAutomationId("LoginTextBox"))?.AsTextBox();
-                var passwordTextBox = window.FindFirstDescendant(cf => cf.ByAutomationId("PasswordTextBox"))?.AsTextBox();
+                var passwordTextBox = window.FindFirstDescendant(cf => cf.ByAutomationId("PasswordBoxId"))?.AsTextBox();
                 var loginButton = window.FindFirstDescendant(cf => cf.ByName("Войти"))?.AsButton();
 
                 loginTextBox.Should().NotBeNull();
@@ -60,13 +65,14 @@ namespace WpfAuthApp.Tests
                 loginButton.Click();
 
                 var welcomeWindow = Retry.WhileNull(() => _app.GetMainWindow(_automation), TimeSpan.FromSeconds(3)).Result;
-                var welcomeText = welcomeWindow.FindFirstDescendant(cf => cf.ByAutomationId("welcomeTextBlock"))?.AsLabel();
+                var welcomeText = welcomeWindow.FindFirstDescendant(cf => cf.ByAutomationId("WelcomeTextBlock"))?.AsLabel();
 
+                welcomeText.Should().NotBeNull();
                 welcomeText.Text.Should().Be("Добро пожаловать, admin, ваша роль - Администратор.");
             }
             finally
             {
-                TakeScreenshot(nameof(Test1_SuccessfulLogin_admin));
+                TakeScreenshot(nameof(Test1_SuccessfulLogin_Admin));
             }
         }
 
@@ -78,7 +84,7 @@ namespace WpfAuthApp.Tests
                 var window = _app.GetMainWindow(_automation);
 
                 var loginTextBox = window.FindFirstDescendant(cf => cf.ByAutomationId("LoginTextBox"))?.AsTextBox();
-                var passwordTextBox = window.FindFirstDescendant(cf => cf.ByAutomationId("PasswordTextBox"))?.AsTextBox();
+                var passwordTextBox = window.FindFirstDescendant(cf => cf.ByAutomationId("PasswordBoxId"))?.AsTextBox();
                 var loginButton = window.FindFirstDescendant(cf => cf.ByName("Войти"))?.AsButton();
 
                 loginTextBox.Text = "user";
@@ -86,8 +92,9 @@ namespace WpfAuthApp.Tests
                 loginButton.Click();
 
                 var welcomeWindow = Retry.WhileNull(() => _app.GetMainWindow(_automation), TimeSpan.FromSeconds(3)).Result;
-                var welcomeText = welcomeWindow.FindFirstDescendant(cf => cf.ByAutomationId("welcomeTextBlock"))?.AsLabel();
+                var welcomeText = welcomeWindow.FindFirstDescendant(cf => cf.ByAutomationId("WelcomeTextBlock"))?.AsLabel();
 
+                welcomeText.Should().NotBeNull();
                 welcomeText.Text.Should().Be("Добро пожаловать, user, ваша роль - Пользователь.");
             }
             finally
@@ -106,8 +113,9 @@ namespace WpfAuthApp.Tests
                 var loginButton = window.FindFirstDescendant(cf => cf.ByName("Войти"))?.AsButton();
                 loginButton.Click();
 
-                var errorText = window.FindFirstDescendant(cf => cf.ByAutomationId("ErrorMessageTextBlock")).AsLabel();
+                var errorText = window.FindFirstDescendant(cf => cf.ByAutomationId("ErrorMessageTextBlock"))?.AsLabel();
 
+                errorText.Should().NotBeNull();
                 errorText.Text.Should().Be("Заполните логин и пароль!");
             }
             finally
@@ -129,7 +137,9 @@ namespace WpfAuthApp.Tests
                 loginTextBox.Text = "admin";
                 loginButton.Click();
 
-                var errorText = window.FindFirstDescendant(cf => cf.ByAutomationId("ErrorMessageTextBlock")).AsLabel();
+                var errorText = window.FindFirstDescendant(cf => cf.ByAutomationId("ErrorMessageTextBlock"))?.AsLabel();
+
+                errorText.Should().NotBeNull();
                 errorText.Text.Should().Be("Введите пароль!");
             }
             finally
@@ -146,14 +156,16 @@ namespace WpfAuthApp.Tests
                 var window = _app.GetMainWindow(_automation);
 
                 var loginTextBox = window.FindFirstDescendant(cf => cf.ByAutomationId("LoginTextBox"))?.AsTextBox();
-                var passwordBox = window.FindFirstDescendant(cf => cf.ByAutomationId("PasswordTextBox"))?.AsTextBox();
+                var passwordBox = window.FindFirstDescendant(cf => cf.ByAutomationId("PasswordBoxId"))?.AsTextBox();
                 var loginButton = window.FindFirstDescendant(cf => cf.ByName("Войти"))?.AsButton();
 
                 loginTextBox.Text = "balbes";
                 passwordBox.Text = "123";
                 loginButton.Click();
 
-                var errorText = window.FindFirstDescendant(cf => cf.ByAutomationId("ErrorMessageTextBlock")).AsLabel();
+                var errorText = window.FindFirstDescendant(cf => cf.ByAutomationId("ErrorMessageTextBlock"))?.AsLabel();
+
+                errorText.Should().NotBeNull();
                 errorText.Text.Should().Be("Пользователь с таким логином не найден!");
             }
             finally
@@ -170,19 +182,21 @@ namespace WpfAuthApp.Tests
                 var window = _app.GetMainWindow(_automation);
 
                 var loginTextBox = window.FindFirstDescendant(cf => cf.ByAutomationId("LoginTextBox"))?.AsTextBox();
-                var passwordBox = window.FindFirstDescendant(cf => cf.ByAutomationId("PasswordTextBox"))?.AsTextBox();
+                var passwordBox = window.FindFirstDescendant(cf => cf.ByAutomationId("PasswordBoxId"))?.AsTextBox();
                 var loginButton = window.FindFirstDescendant(cf => cf.ByName("Войти"))?.AsButton();
 
                 loginTextBox.Text = "admin";
                 passwordBox.Text = "awd";
                 loginButton.Click();
-                
-                var errorText = window.FindFirstDescendant(cf => cf.ByAutomationId("ErrorMessageTextBlock")).AsLabel();
+
+                var errorText = window.FindFirstDescendant(cf => cf.ByAutomationId("ErrorMessageTextBlock"))?.AsLabel();
+
+                errorText.Should().NotBeNull();
                 errorText.Text.Should().Be("Неверный пароль!");
             }
             finally
             {
-                TakeScreenshot(nameof(Test6_WrongPassword_ShowsError))
+                TakeScreenshot(nameof(Test6_WrongPassword_ShowsError));
             }
         }
     }

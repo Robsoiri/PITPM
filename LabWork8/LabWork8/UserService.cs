@@ -1,6 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using System.Collections.Generic;
+using System.Linq;
 
 namespace LabWork8
 {
@@ -8,11 +7,11 @@ namespace LabWork8
     {
         public static readonly List<User> Users = new List<User>
         {
-            new User { Login = "admin", Password = "123", Role = "Администратор"},
-            new User { Login = "user" , Password = "qwe", Role = "Пользователь"}
+            new User { Login = "admin", Password = "123", Role = "Администратор" },
+            new User { Login = "user", Password = "qwe", Role = "Пользователь" }
         };
 
-        public static (bool isSuccess, string Message, string Role) Authenticate(string login, string password)
+        public static (bool IsSuccess, string Message, string Role) Authenticate(string login, string password)
         {
             if (string.IsNullOrWhiteSpace(login) && string.IsNullOrWhiteSpace(password))
                 return (false, "Заполните логин и пароль!", null);
@@ -23,7 +22,7 @@ namespace LabWork8
             if (string.IsNullOrWhiteSpace(password))
                 return (false, "Введите пароль!", null);
 
-            var user = Users.FirstOrDefault(user => user.Login == login);
+            var user = Users.FirstOrDefault(u => u.Login == login);
             if (user == null)
                 return (false, "Пользователь с таким логином не найден!", null);
 
@@ -32,6 +31,5 @@ namespace LabWork8
 
             return (true, "Успешно!", user.Role);
         }
-        
     }
 }

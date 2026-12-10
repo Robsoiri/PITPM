@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\221\\Students\\ISPP-55\\LabWork10\\",
+  "WorkspaceRootPath": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork10\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{939C4775-7B22-4AF3-9D26-617A60D1E309}|PasswordUtils\\PasswordUtils.csproj|c:\\users\\221\\students\\ispp-55\\labwork10\\passwordutils\\passwordvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{939C4775-7B22-4AF3-9D26-617A60D1E309}|PasswordUtils\\PasswordUtils.csproj|solutionrelative:passwordutils\\passwordvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A925487D-F239-BD62-0B32-EA3638A802F5}|PasswordValidatorTests\\PasswordUtils.Tests.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\pitpm\\labwork10\\passwordvalidatortests\\passwordvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A925487D-F239-BD62-0B32-EA3638A802F5}|PasswordValidatorTests\\PasswordUtils.Tests.csproj|solutionrelative:passwordvalidatortests\\passwordvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A925487D-F239-BD62-0B32-EA3638A802F5}|PasswordValidatorTests\\PasswordUtils.Tests.csproj|c:\\users\\221\\students\\ispp-55\\labwork10\\passwordvalidatortests\\passwordvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A925487D-F239-BD62-0B32-EA3638A802F5}|PasswordValidatorTests\\PasswordUtils.Tests.csproj|solutionrelative:passwordvalidatortests\\passwordvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{939C4775-7B22-4AF3-9D26-617A60D1E309}|PasswordUtils\\PasswordUtils.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\pitpm\\labwork10\\passwordutils\\passwordvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{939C4775-7B22-4AF3-9D26-617A60D1E309}|PasswordUtils\\PasswordUtils.csproj|solutionrelative:passwordutils\\passwordvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,40 +18,35 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "PasswordValidator.cs",
-              "DocumentMoniker": "C:\\Users\\221\\Students\\ISPP-55\\LabWork10\\PasswordUtils\\PasswordValidator.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork10\\PasswordUtils\\PasswordValidator.cs",
               "RelativeDocumentMoniker": "PasswordUtils\\PasswordValidator.cs",
-              "ToolTip": "C:\\Users\\221\\Students\\ISPP-55\\LabWork10\\PasswordUtils\\PasswordValidator.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork10\\PasswordUtils\\PasswordValidator.cs",
               "RelativeToolTip": "PasswordUtils\\PasswordValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-21T06:00:14.383Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "PasswordValidatorTests.cs",
-              "DocumentMoniker": "C:\\Users\\221\\Students\\ISPP-55\\LabWork10\\PasswordValidatorTests\\PasswordValidatorTests.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork10\\PasswordValidatorTests\\PasswordValidatorTests.cs",
               "RelativeDocumentMoniker": "PasswordValidatorTests\\PasswordValidatorTests.cs",
-              "ToolTip": "C:\\Users\\221\\Students\\ISPP-55\\LabWork10\\PasswordValidatorTests\\PasswordValidatorTests.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork10\\PasswordValidatorTests\\PasswordValidatorTests.cs",
               "RelativeToolTip": "PasswordValidatorTests\\PasswordValidatorTests.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBgAAABRAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-21T05:48:28.88Z"
+              "WhenOpened": "2026-10-21T05:48:28.88Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
