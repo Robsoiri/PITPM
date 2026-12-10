@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PasswordUtils/PasswordUtils.csproj" Id="939c4775-7b22-4af3-9d26-617a60d1e309" />
+  <Project Path="PasswordValidatorTests/PasswordUtils.Tests.csproj" />
+</Solution>

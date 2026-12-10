@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LabWork8/LabWork8.csproj" />
+  <Project Path="WpfAuthApp.Tests/WpfAuthApp.Tests.csproj" />
+</Solution>
