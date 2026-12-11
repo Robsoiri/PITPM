@@ -1,0 +1,14 @@
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\bin\Release\net10.0\Task2.exe
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\bin\Release\net10.0\Task2.deps.json
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\bin\Release\net10.0\Task2.runtimeconfig.json
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\bin\Release\net10.0\Task2.dll
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\bin\Release\net10.0\Task2.pdb
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\obj\Release\net10.0\Task2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\obj\Release\net10.0\Task2.AssemblyInfoInputs.cache
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\obj\Release\net10.0\Task2.AssemblyInfo.cs
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\obj\Release\net10.0\Task2.csproj.CoreCompileInputs.cache
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\obj\Release\net10.0\Task2.dll
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\obj\Release\net10.0\refint\Task2.dll
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\obj\Release\net10.0\Task2.pdb
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\obj\Release\net10.0\Task2.genruntimeconfig.cache
+C:\Users\221\Students\ISPP-55\LabWork11\Task2\obj\Release\net10.0\ref\Task2.dll

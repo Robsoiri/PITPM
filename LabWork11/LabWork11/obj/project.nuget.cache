@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "T73Tzed26m8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\221\\Students\\ISPP-55\\LabWork11\\LabWork11\\LabWork11.csproj",
+  "expectedPackageFiles": [
+    "C:\\NugetCache\\Packages\\benchmarkdotnet\\0.15.8\\benchmarkdotnet.0.15.8.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\benchmarkdotnet.annotations\\0.15.8\\benchmarkdotnet.annotations.0.15.8.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\commandlineparser\\2.9.1\\commandlineparser.2.9.1.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\gee.external.capstone\\2.3.0\\gee.external.capstone.2.3.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\iced\\1.21.0\\iced.1.21.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.codeanalysis.analyzers\\3.11.0\\microsoft.codeanalysis.analyzers.3.11.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.codeanalysis.common\\4.14.0\\microsoft.codeanalysis.common.4.14.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.codeanalysis.csharp\\4.14.0\\microsoft.codeanalysis.csharp.4.14.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.diagnostics.netcore.client\\0.2.510501\\microsoft.diagnostics.netcore.client.0.2.510501.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.diagnostics.runtime\\3.1.512801\\microsoft.diagnostics.runtime.3.1.512801.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.diagnostics.tracing.traceevent\\3.1.21\\microsoft.diagnostics.tracing.traceevent.3.1.21.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.dotnet.platformabstractions\\3.1.6\\microsoft.dotnet.platformabstractions.3.1.6.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.extensions.dependencyinjection\\6.0.0\\microsoft.extensions.dependencyinjection.6.0.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.extensions.dependencyinjection.abstractions\\6.0.0\\microsoft.extensions.dependencyinjection.abstractions.6.0.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.extensions.logging\\6.0.0\\microsoft.extensions.logging.6.0.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.extensions.logging.abstractions\\6.0.0\\microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.extensions.options\\6.0.0\\microsoft.extensions.options.6.0.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\microsoft.extensions.primitives\\6.0.0\\microsoft.extensions.primitives.6.0.0.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\perfolizer\\0.6.1\\perfolizer.0.6.1.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\pragmastat\\3.2.4\\pragmastat.3.2.4.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\system.codedom\\9.0.5\\system.codedom.9.0.5.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\system.management\\9.0.5\\system.management.9.0.5.nupkg.sha512",
+    "C:\\NugetCache\\Packages\\system.reflection.typeextensions\\4.7.0\\system.reflection.typeextensions.4.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}

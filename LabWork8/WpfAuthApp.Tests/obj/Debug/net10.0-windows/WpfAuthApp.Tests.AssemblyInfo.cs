@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WpfAuthApp.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4eb0da73163d3ae857c9b0f20eefbc06bfc46509")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6459b82b5a720e7503eabc768d27e79a8f4eb2fa")]
 [assembly: System.Reflection.AssemblyProductAttribute("WpfAuthApp.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WpfAuthApp.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

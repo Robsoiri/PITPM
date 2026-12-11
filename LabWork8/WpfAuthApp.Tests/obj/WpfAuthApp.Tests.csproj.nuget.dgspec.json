@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Проекты\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj": {}
+    "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj": {}
   },
   "projects": {
-    "D:\\Проекты\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj": {
+    "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Проекты\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj",
+        "projectUniqueName": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj",
         "projectName": "WpfAuthApp.Tests",
-        "projectPath": "D:\\Проекты\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj",
-        "packagesPath": "C:\\Users\\Кирилл\\.nuget\\packages\\",
-        "outputPath": "D:\\Проекты\\PITPM\\LabWork8\\WpfAuthApp.Tests\\obj\\",
+        "projectPath": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj",
+        "packagesPath": "C:\\NugetCache\\Packages",
+        "outputPath": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\WpfAuthApp.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Кирилл\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\221\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

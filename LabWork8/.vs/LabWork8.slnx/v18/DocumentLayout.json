@@ -1,37 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\",
+  "WorkspaceRootPath": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{72EA1D00-76E1-F108-BA6C-1D26FDE8D978}|WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\pitpm\\labwork8\\wpfauthapp.tests\\wpfauthapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{72EA1D00-76E1-F108-BA6C-1D26FDE8D978}|WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj|solutionrelative:wpfauthapp.tests\\wpfauthapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72EA1D00-76E1-F108-BA6C-1D26FDE8D978}|WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\pitpm\\labwork8\\wpfauthapp.tests\\authuitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72EA1D00-76E1-F108-BA6C-1D26FDE8D978}|WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj|solutionrelative:wpfauthapp.tests\\authuitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\pitpm\\labwork8\\labwork8\\welcomewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\welcomewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\pitpm\\labwork8\\labwork8\\welcomewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\welcomewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\pitpm\\labwork8\\labwork8\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\pitpm\\labwork8\\labwork8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\pitpm\\labwork8\\labwork8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|c:\\users\\221\\students\\ispp-55\\pitpm\\labwork8\\labwork8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\pitpm\\labwork8\\labwork8\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|c:\\users\\221\\students\\ispp-55\\pitpm\\labwork8\\labwork8\\welcomewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\welcomewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72EA1D00-76E1-F108-BA6C-1D26FDE8D978}|WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj|c:\\users\\221\\students\\ispp-55\\pitpm\\labwork8\\wpfauthapp.tests\\authuitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72EA1D00-76E1-F108-BA6C-1D26FDE8D978}|WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj|solutionrelative:wpfauthapp.tests\\authuitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72EA1D00-76E1-F108-BA6C-1D26FDE8D978}|WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj|c:\\users\\221\\students\\ispp-55\\pitpm\\labwork8\\wpfauthapp.tests\\wpfauthapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{72EA1D00-76E1-F108-BA6C-1D26FDE8D978}|WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj|solutionrelative:wpfauthapp.tests\\wpfauthapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|c:\\users\\221\\students\\ispp-55\\pitpm\\labwork8\\labwork8\\welcomewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\welcomewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|c:\\users\\221\\students\\ispp-55\\pitpm\\labwork8\\labwork8\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|c:\\users\\221\\students\\ispp-55\\pitpm\\labwork8\\labwork8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|c:\\users\\221\\students\\ispp-55\\pitpm\\labwork8\\labwork8\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BCE758B2-5923-EF2A-1C01-31A521460867}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -42,15 +42,23 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 8,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "WpfAuthApp.Tests",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj",
               "RelativeDocumentMoniker": "WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj",
+              "ToolTip": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj",
               "RelativeToolTip": "WpfAuthApp.Tests\\WpfAuthApp.Tests.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -60,13 +68,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "AuthUiTests.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\WpfAuthApp.Tests\\AuthUiTests.cs",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\WpfAuthApp.Tests\\AuthUiTests.cs",
               "RelativeDocumentMoniker": "WpfAuthApp.Tests\\AuthUiTests.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\WpfAuthApp.Tests\\AuthUiTests.cs",
+              "ToolTip": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\WpfAuthApp.Tests\\AuthUiTests.cs",
               "RelativeToolTip": "WpfAuthApp.Tests\\AuthUiTests.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABmAAAAAAAAAA==",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAkwCMAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-12T08:52:15.813Z",
               "EditorCaption": "",
@@ -74,25 +82,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "WelcomeWindow.xaml.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\WelcomeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\WelcomeWindow.xaml.cs",
               "RelativeDocumentMoniker": "LabWork8\\WelcomeWindow.xaml.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\WelcomeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\WelcomeWindow.xaml.cs",
               "RelativeToolTip": "LabWork8\\WelcomeWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-12T08:49:51.006Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "WelcomeWindow.xaml",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\WelcomeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\WelcomeWindow.xaml",
               "RelativeDocumentMoniker": "LabWork8\\WelcomeWindow.xaml",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\WelcomeWindow.xaml",
+              "ToolTip": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\WelcomeWindow.xaml",
               "RelativeToolTip": "LabWork8\\WelcomeWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-10-12T08:47:15.876Z",
@@ -101,25 +108,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "UserService.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\UserService.cs",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\UserService.cs",
               "RelativeDocumentMoniker": "LabWork8\\UserService.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\UserService.cs",
+              "ToolTip": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\UserService.cs",
               "RelativeToolTip": "LabWork8\\UserService.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAgwCMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-12T08:27:07.039Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "User.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\User.cs",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\User.cs",
               "RelativeDocumentMoniker": "LabWork8\\User.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\User.cs",
+              "ToolTip": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\User.cs",
               "RelativeToolTip": "LabWork8\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -128,11 +134,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\MainWindow.xaml",
               "RelativeDocumentMoniker": "LabWork8\\MainWindow.xaml",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\MainWindow.xaml",
               "RelativeToolTip": "LabWork8\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-10-12T08:20:51.956Z",
@@ -141,16 +147,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "LabWork8\\MainWindow.xaml.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\PITPM\\LabWork8\\LabWork8\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\221\\Students\\ISPP-55\\PITPM\\LabWork8\\LabWork8\\MainWindow.xaml.cs",
               "RelativeToolTip": "LabWork8\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAgwB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-12T08:20:49.926Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
